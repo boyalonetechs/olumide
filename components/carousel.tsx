@@ -213,11 +213,11 @@ export default function Carousel() {
         </section>
 
         {/* Mobile: plain stacked gallery (no horizontal pinning) */}
-        <div className="space-y-6 md:hidden">
+        <div className="grid grid-cols-1 gap-6 md:hidden">
           {SLIDES.map((slide, i) => (
             <div
               key={`${slide.src}-${i}`}
-              className="relative overflow-hidden rounded-3xl shadow-sm"
+              className="relative overflow-hidden rounded-3xl border border-zinc-200 bg-white shadow-sm"
             >
               <button
                 onClick={() => setActiveImg(i)}

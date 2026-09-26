@@ -77,7 +77,7 @@ export function Footer() {
             </svg>
           </a>
           <a
-            href="https://www.linkedin.com/in/olumide-david-79b17726"
+            href="https://www.linkedin.com/in/olumide-david-79b17726a"
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"

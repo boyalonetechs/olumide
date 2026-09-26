@@ -152,7 +152,7 @@ export function Hero() {
         </motion.div>
 
         {/* Intro copy for mobile — stacked under the portrait */}
-        <div className="mt-10 w-full space-y-5 md:hidden">
+        <div className="mt-10 hidden w-full space-y-5 md:hidden">
           <motion.p
             initial={{ x: -40, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
@@ -169,7 +169,7 @@ export function Hero() {
             initial={{ x: 40, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
-            className="max-w-[36ch] text-xs font-normal leading-relaxed text-zinc-800"
+            className="max-w-[36ch] hidden lg:inline text-xs font-normal leading-relaxed text-zinc-800"
           >
             I build interactive dashboards and reports that enable
             decision-makers to understand their business and uncover growth
