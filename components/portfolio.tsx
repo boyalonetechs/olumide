@@ -23,6 +23,7 @@ const STACK = [
   { tool: "SQL", level: 92 },
   { tool: "Google Apps Script", level: 90 },
   { tool: "Python", level: 88 },
+  { tool: "DataBricks", level: 90 },
 ];
 
 /**
